@@ -1,6 +1,6 @@
-no = 0
+no = input("Enter a number")
 
 if no % 2 == 0:
-    print("Number is Even")
+    print(f"{no} is Even Number")
 else:
-    print("Number is Odd")
+    print(f"{no} is Odd Number")
